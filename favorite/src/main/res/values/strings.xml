@@ -1,0 +1,8 @@
+<resources>
+    <string name="favorite_title">Berita Favorit</string>
+    <string name="favorite_swipe_hint">Geser berita ke samping untuk menghapus dari favorit</string>
+    <string name="favorite_empty_title">Belum ada favorit</string>
+    <string name="favorite_empty_message">Tekan ikon hati di halaman detail berita untuk menyimpannya di sini.</string>
+    <string name="favorite_deleted">Berita dihapus dari favorit</string>
+    <string name="action_undo">Urungkan</string>
+</resources>

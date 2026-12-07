@@ -1,0 +1,1 @@
+-keep class com.capstone.kabarkini.favorite.FavoriteFragment { <init>(); }

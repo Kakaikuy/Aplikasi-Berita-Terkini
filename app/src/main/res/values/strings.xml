@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">KabarKini</string>
+    <string name="home_subtitle">Berita utama hari ini</string>
+
+    <string name="menu_home">Beranda</string>
+    <string name="menu_search">Cari</string>
+    <string name="menu_favorite">Favorit</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="title_detail">Detail Berita</string>
+    <!-- Dipakai oleh manifest dynamic feature "favorite" -->
+    <string name="title_favorite_module">Favorit</string>
+
+    <string name="category_general">Umum</string>
+    <string name="category_business">Bisnis</string>
+    <string name="category_technology">Teknologi</string>
+    <string name="category_science">Sains</string>
+    <string name="category_health">Kesehatan</string>
+    <string name="category_sports">Olahraga</string>
+    <string name="category_entertainment">Hiburan</string>
+
+    <string name="state_error_title">Gagal memuat berita</string>
+    <string name="state_empty_news_title">Belum ada berita</string>
+    <string name="state_empty_news_message">Tidak ada berita untuk kategori ini. Coba kategori lain atau muat ulang.</string>
+    <string name="showing_cached_news">Gagal memperbarui. Menampilkan berita tersimpan.</string>
+
+    <string name="search_hint">Cari berita, topik, atau tokoh…</string>
+    <string name="state_search_idle_title">Cari berita apa saja</string>
+    <string name="state_search_idle_message">Ketik minimal 2 huruf untuk mulai mencari.</string>
+    <string name="state_search_empty_title">Tidak ditemukan</string>
+    <string name="state_search_empty_message">Tidak ada berita untuk \"%1$s\".</string>
+
+    <string name="action_back">Kembali</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_read_more">Baca selengkapnya</string>
+    <string name="action_add_favorite">Tambah ke favorit</string>
+    <string name="action_remove_favorite">Hapus dari favorit</string>
+    <string name="favorite_added">Ditambahkan ke favorit</string>
+    <string name="favorite_removed">Dihapus dari favorit</string>
+    <string name="no_browser">Tidak ada aplikasi browser</string>
+    <string name="cd_article_image">Gambar berita</string>
+
+    <string name="settings_section_display">Tampilan</string>
+    <string name="settings_theme_title">Tema aplikasi</string>
+    <string name="settings_theme_desc">Pilih tampilan terang, gelap, atau ikuti sistem</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_version">Versi %1$s</string>
+    <string name="settings_about_desc">Data berita disediakan oleh NewsAPI.org.</string>
+</resources>

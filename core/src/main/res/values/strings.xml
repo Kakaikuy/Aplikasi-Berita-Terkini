@@ -1,0 +1,5 @@
+<resources>
+    <string name="unknown_source">Sumber tidak diketahui</string>
+    <string name="cd_article_thumbnail">Gambar artikel</string>
+    <string name="action_retry">Coba lagi</string>
+</resources>
