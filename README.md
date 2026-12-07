@@ -65,7 +65,7 @@ Workflow: `.github/workflows/android-ci.yml`, berjalan pada setiap push/PR ke `m
 ## Security
 | Teknik | Lokasi |
 |---|---|
-| Obfuscation R8/ProGuard | `app/build.gradle.kts` (`isMinifyEnabled`, `isShrinkResources`), `app/proguard-rules.pro`, `core/consumer-rules.pro`, `favorite/proguard-rules.pro` |
+| Obfuscation R8/ProGuard (`isMinifyEnabled = true` pada variant debug & release) | Module app: `app/build.gradle.kts` (+ `isShrinkResources` di release), `app/proguard-rules.pro`; module core: `core/build.gradle.kts`, `core/proguard-rules.pro`, `core/consumer-rules.pro`; module favorite: `favorite/proguard-rules.pro` |
 | Enkripsi database (SQLCipher) | `core/.../core/di/CoreModule.kt` (`SupportOpenHelperFactory`), database `kabarkini_secure.db` |
 | Passphrase dilindungi Android Keystore (AES-256-GCM) | `core/.../core/data/source/local/security/DatabasePassphrase.kt` |
 | Certificate pinning (OkHttp) | `core/.../core/data/source/remote/security/CertificatePins.kt`, dipasang di `CoreModule.kt` |

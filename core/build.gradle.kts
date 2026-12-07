@@ -34,7 +34,21 @@ android {
 
     buildTypes {
         debug {
+            isMinifyEnabled = true
             enableUnitTestCoverage = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+                "consumer-rules.pro"
+            )
+        }
+        release {
+            isMinifyEnabled = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+                "consumer-rules.pro"
+            )
         }
     }
     testOptions {
